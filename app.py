@@ -2,8 +2,8 @@ import os
 import telebot
 from flask import Flask, request, abort
 
-# ⚠️ Токен читается из переменных окружения, не вписывайте его в код
-TOKEN = os.getenv('TELEGRAM_BOT_TOKEN')
+
+TOKEN = os.getenv('9292788857:AAH-ut8Z3GmYK-tKVcy_4AyKYd2Xvj7fbmM')
 if not TOKEN:
     raise ValueError("Не настроена переменная окружения TELEGRAM_BOT_TOKEN")
 
